@@ -1,0 +1,6 @@
+{
+  "name": "STRONGHOLD",
+  "description": "3D open-world survival game featuring 9 procedural biomes, crafting, building, combat, structures, and 7 difficulty tiers including hardcore body-part damage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
